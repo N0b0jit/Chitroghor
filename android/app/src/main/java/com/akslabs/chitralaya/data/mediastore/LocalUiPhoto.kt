@@ -1,0 +1,18 @@
+package com.akslabs.cloudgallery.data.mediastore
+
+import android.os.Parcelable
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+data class LocalUiPhoto(
+    val localId: String,
+    val pathUri: String,
+    val mimeType: String,
+    val displayDateMillis: Long,
+    val size: Long = 0,
+    val remoteId: String? = null,
+    val duration: Long = 0,
+    val isVideo: Boolean = false
+) : Parcelable
+
+
